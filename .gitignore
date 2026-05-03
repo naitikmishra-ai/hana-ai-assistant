@@ -1,0 +1,49 @@
+# ── Environment & Secrets ──────────────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ── Virtual Environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── macOS ──────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# ── IDE ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Project-specific (runtime data) ───────────────────────────
+temp/
+logs/
+chrome_profile/
+memory.db
+memory_data/
+*.wav
+!sampleclone.wav
+
+# ── Model cache ───────────────────────────────────────────────
+*.bin
+*.safetensors
+*.onnx

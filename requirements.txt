@@ -1,0 +1,32 @@
+# ── Core Framework ────────────────────────────────────────────
+PyQt6>=6.5                           # Desktop GUI framework
+
+# ── AI / LLM ─────────────────────────────────────────────────
+groq>=0.4.0                          # Groq API client (GPT-OSS-120B, Llama 4 Scout)
+requests>=2.31.0                     # Cloudflare Workers AI HTTP calls
+python-dotenv>=1.0.0                 # Environment variable management
+
+# ── Speech-to-Text (STT) ─────────────────────────────────────
+SpeechRecognition>=3.10.0            # Google STT for voice input
+PyAudio>=0.2.14                      # Microphone access
+
+# ── Text-to-Speech (TTS) ─────────────────────────────────────
+mlx-audio>=0.1.0                     # MLX-native TTS inference (Apple Silicon)
+soundfile>=0.12.0                    # WAV file I/O
+numpy>=1.24.0                        # Audio array processing
+
+# ── Vision ────────────────────────────────────────────────────
+opencv-python>=4.8.0                 # Webcam capture
+
+# ── Browser Automation ───────────────────────────────────────
+playwright>=1.40.0                   # Chrome automation via CDP
+
+# ── Telegram Bridge ──────────────────────────────────────────
+python-telegram-bot>=20.0            # Telegram bot integration
+
+# ── Memory System ────────────────────────────────────────────
+sentence-transformers>=2.2.0         # Semantic embeddings (optional, advanced memory)
+
+# ── macOS Native ─────────────────────────────────────────────
+pyobjc-framework-Cocoa; sys_platform == 'darwin'  # Native macOS APIs
+pynput                               # Global hotkey fallback
